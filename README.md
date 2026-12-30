@@ -1287,6 +1287,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Pulse (ANSHSINGH050404)](https://github.com/ANSHSINGH050404/Pulse) - Sort Linux processes while monitoring CPU load, memory consumption and network traffic.
 - [qtop](https://github.com/burakbuilds/qtop) - Identify resource-intensive Mac applications and quit them from a terminal dashboard.
 - [Quarry](https://github.com/OneNoted/blood-quarry) - Join CSV files with SQL and save the resulting tables locally.
+- [ramcap](https://github.com/SauravKanchan/ramcap) - Stop a command and everything it started when their total memory passes a cap on macOS.
 - [rex-blood](https://github.com/maximilianpw/rex-blood) - Open Rex sessions through a Linux desktop frontend.
 - [Rhumb Tiler](https://github.com/swork1/rhumb-tiler) - Package map data from GeoJSON or CSV as a vector tileset in MBTiles.
 - [ronq](https://github.com/ronakpjain/ronq) - Run several commands concurrently and tell their output apart by label.
