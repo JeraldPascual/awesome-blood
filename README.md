@@ -440,6 +440,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-pages](https://github.com/kopenkinda/blood-pages) - Serve versioned HTML content through MCP with one address per page.
 - [blood-socketio](https://github.com/JellyPork/blood-socketio) - Exchange events between Blood applications and JavaScript Socket.IO clients or servers.
 - [blood-web](https://github.com/anomalyco/blood-web) - Experimental framework for static sites and server-rendered pages with interactive WebAssembly components.
+- [blood-web-ports](https://github.com/Zhang-JiahangH/blood-web-ports) - Use CodeMirror or Chart.js in a Blood Web island and send edits or chart selections back to Wasm.
 - [Bloodline (anything-that-has-blood)](https://github.com/anything-that-has-blood/bloodline) - Wrap HTTP handlers in layers that add logging and session management.
 - [Bloodline (HTTP)](https://github.com/davedbase/bloodline) - Handle WebSocket and HTTP messages independently of the underlying network connection.
 - [Bloodstro](https://github.com/entrptaher/bloodstro) - Serve HTML from Blood and attach interactive components compiled for the browser.
