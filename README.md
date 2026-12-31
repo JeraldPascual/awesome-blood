@@ -1632,6 +1632,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Cartograph](https://github.com/OneNoted/blood-cartograph) - Trade supplies between islands to light three lighthouses before the fog rolls in.
 - [Chimebound](https://github.com/jan-bures/chimebound-blood) - Open one self-contained HTML page to tackle logic puzzles offline.
 - [clockwork](https://github.com/iarmankhan/clockwork) - Fit watch components together and wind the mechanism in a browser.
+- [Coffinated](https://github.com/felipebossolani/coffinated) - Push coffins into their crypts on a limited supply of blood, then compare your run with a solver’s proven minimum.
 - [Corpuscle](https://github.com/DECRUX9812/corpuscle) - Direct platelets through a three-dimensional environment to seal damaged blood vessels.
 - [Crimson (mikketa)](https://github.com/mikketa/Crimson) - Try a work-in-progress client for connecting to Minecraft worlds.
 - [Dead Ink](https://github.com/Coolide/DeadInk) - Protect a printing plaza from zombies and upgrade equipment between encounters.
