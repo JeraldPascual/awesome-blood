@@ -936,6 +936,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [gitleaks-blood](https://github.com/Siemko/gitleaks-blood) - Check your own Git history for inadvertently published credentials.
 - [Given](https://github.com/vibesdotdev/given-lang) - Express a rule in plain English and look for counterexamples.
 - [Hegelglobin](https://github.com/pvillega/Hegelglobin) - Minimize failing Hegel property tests into cases that are easier to reproduce.
+- [Heisenbleed](https://github.com/felipebossolani/heisenbleed) - See every execution order of a small concurrent program as a graph and follow the shortest path to its bug.
 - [judgelint-blood](https://github.com/jpcamara/judgelint-blood) - Apply project-specific judgelint rules through a language model during code review.
 - [kekkijyutsu](https://github.com/Allianaab2m/kekkijyutsu) - Compare snapshots and report changes alongside source diagnostics or rendered Markdown.
 - [motion-judge](https://github.com/andcross-studio/motion-judge) - Find stalled frames and skipped pointer movements in recorded interface tests.
