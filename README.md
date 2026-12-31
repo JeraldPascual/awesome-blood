@@ -1666,6 +1666,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Offscroll](https://github.com/Popoch39/offscroll) - Push rivals beyond the edge of a hand-inked platform arena.
 - [Only Blood](https://github.com/nearbycoder/only-blood) - Climb through the body to stay ahead of rising blood.
 - [Orc Blood](https://github.com/TheOrcDev/orc-blood) - Prototype a small 3D browser game with an experimental Blood engine.
+- [Outburn](https://github.com/felipebossolani/outburn) - Drive a pseudo-3D road in the browser while a sunrise chases your car.
 - [Patch Six](https://github.com/zhabinskiy/blood-patch-six) - Build up a musical arrangement by matching six cables to colored sockets.
 - [Pipe Crashers](https://github.com/Alcanjaz/pipeline-crashers) - Battle through a failing software build in a three-dimensional browser adventure.
 - [platelet](https://github.com/corasan/platelet) - Turn text descriptions of pixel art into sprite sheets and Godot assets.
