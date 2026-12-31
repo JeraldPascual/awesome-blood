@@ -1641,6 +1641,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Dernier Arrêt](https://github.com/nearbycoder/dernier-arret) - Fend off zombies from a deserted Paris subway platform in a web game.
 - [Destroy Your Company Speedrun Simulator](https://github.com/derbaderbin/destroy-your-company-speedrun-simulator) - See how quickly you can bankrupt an imaginary AI startup in a browser.
 - [Driftlight](https://github.com/jackmcpickle/mcpickle-merge) - Combine identical objects on an island and resume from a local browser save.
+- [Dripula](https://github.com/felipebossolani/dripula) - Eat drops to slow your bleeding while ghosts track your scent through a castle maze in the browser.
 - [dropet](https://github.com/raythurman2386/dropet) - Raise a pixel art pet by feeding and playing with a blood drop.
 - [echo-game](https://github.com/arturo-source/echo-game) - Use audio clues to slip through unlit rooms and solve puzzles.
 - [Espectral Client](https://github.com/hensito701/espectral-client) - Choose between standard and modified Minecraft installations in a desktop launcher.
