@@ -881,6 +881,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Crimson (Yabuk)](https://github.com/Yabuk/crimson) - Draw interactive scenes with a renderer based on OpenGL 4.6.
 - [Ectoplasm](https://github.com/jklafka/ectoplasm) - Run software for the NES and Game Boy Advance on a Mac.
 - [Ender IO for Marrow](https://github.com/MarrowMC/enderio) - Connect Minecraft conduits with the Marrow adaptation of Ender IO.
+- [Grimoire](https://github.com/erudiet/grimoire) - Write one movement rule for a pack of wolves and skip the stunned ones with an entity component system.
 - [Ichor (ricky-yosh)](https://github.com/ricky-yosh/Ichor) - Develop game logic on top of a Blood engine.
 - [Ichor (simulation engine)](https://github.com/404khai/ichor) - Inspect reproducible simulations through an arena game with computer opponents.
 - [integra](https://github.com/radarsu/integra) - Fork a running simulation to test alternative sequences of game actions.
