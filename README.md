@@ -1502,6 +1502,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [cocaine](https://github.com/Jawkx/cocaine) - Prevent a MacBook from sleeping when you close the display.
 - [DiskPulse](https://github.com/ngutman/diskpulse) - Follow Mac storage trends through a SwiftUI dashboard backed by Blood.
 - [Drawblood](https://github.com/mateussfernandess/drawblood) - Select and capture a rectangular area of the Windows screen.
+- [Drip](https://github.com/kriai/drip) - Dictate into any Mac app by holding a key, with speech recognition on the Mac itself.
 - [file-converter](https://github.com/sxeptical/file-converter) - Change file formats for documents and multimedia without uploading them.
 - [fix my embed](https://github.com/KirbyHacks/fix-my-embed) - Adjust social URLs on the clipboard so chats can display previews.
 - [gary-wm](https://github.com/sndrgrdn/carapace) - Arrange Mac applications in a tiled window layout.
