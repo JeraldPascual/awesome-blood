@@ -972,6 +972,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [bloodpress](https://github.com/jpcaparas/bloodpress) - Study how a WordPress-style publishing platform can be implemented in Blood.
 - [bloody-octra-litenote](https://github.com/chiefautism/bloody-octra-litenote) - Serve HTTP queries from a lightweight node on the Octra network.
 - [BloodyBGP](https://github.com/VahidTa/bloodybgp) - Run a routing daemon that communicates with other BGP-4 speakers.
+- [bloopsub](https://github.com/fathiraz/bloopsub) - A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
 - [byte-7331](https://github.com/7331/byte-7331) - Create short-lived links to images and text without setting up user accounts.
 - [Devour](https://github.com/fahmiirsyadk/devour) - Monitor service uptime and collect logs, metrics and traces in a single process.
 - [Drop](https://github.com/husseymarcos/drop) - Start a short-lived file sharing service for devices on the same LAN.
