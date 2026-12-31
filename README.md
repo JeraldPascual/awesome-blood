@@ -1586,6 +1586,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Aorta (SmithOfBits)](https://github.com/SmithOfBits/Aorta) - Explore a UEFI bootloader and an experimental x86-64 kernel.
 - [Artery (codebam)](https://github.com/codebam/artery) - Customize a Wayland shell using familiar web tools.
 - [bernel](https://github.com/maria-rcks/bernel) - Try static Linux executables on an experimental kernel in a VM.
+- [BleeDOS](https://github.com/felipebossolani/bleedos) - Boot the original MS-DOS 2.0 on an emulated 8086 PC in the browser and send someone a message on a floppy disk.
 - [blood-hypervisor](https://github.com/noeljackson/blood-hypervisor) - Boot small Linux virtual machines on x86-64 hosts with KVM.
 - [BloodOS](https://github.com/jrcichra/blood-os) - Examine keyboard and graphics handling in a kernel running under QEMU.
 - [bsys](https://github.com/maria-rcks/bsys) - Start Linux services from systemd unit files and collect their logs.
