@@ -937,6 +937,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [gitleaks-blood](https://github.com/Siemko/gitleaks-blood) - Check your own Git history for inadvertently published credentials.
 - [Given](https://github.com/vibesdotdev/given-lang) - Express a rule in plain English and look for counterexamples.
 - [Hegelglobin](https://github.com/pvillega/Hegelglobin) - Minimize failing Hegel property tests into cases that are easier to reproduce.
+- [Heisenbleed](https://github.com/felipebossolani/heisenbleed) - See every execution order of a small concurrent program as a graph and follow the shortest path to its bug.
 - [judgelint-blood](https://github.com/jpcamara/judgelint-blood) - Apply project-specific judgelint rules through a language model during code review.
 - [kekkijyutsu](https://github.com/Allianaab2m/kekkijyutsu) - Compare snapshots and report changes alongside source diagnostics or rendered Markdown.
 - [motion-judge](https://github.com/andcross-studio/motion-judge) - Find stalled frames and skipped pointer movements in recorded interface tests.
@@ -1586,6 +1587,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Aorta (SmithOfBits)](https://github.com/SmithOfBits/Aorta) - Explore a UEFI bootloader and an experimental x86-64 kernel.
 - [Artery (codebam)](https://github.com/codebam/artery) - Customize a Wayland shell using familiar web tools.
 - [bernel](https://github.com/maria-rcks/bernel) - Try static Linux executables on an experimental kernel in a VM.
+- [BleeDOS](https://github.com/felipebossolani/bleedos) - Boot the original MS-DOS 2.0 on an emulated 8086 PC in the browser and send someone a message on a floppy disk.
 - [blood-hypervisor](https://github.com/noeljackson/blood-hypervisor) - Boot small Linux virtual machines on x86-64 hosts with KVM.
 - [BloodOS](https://github.com/jrcichra/blood-os) - Examine keyboard and graphics handling in a kernel running under QEMU.
 - [bsys](https://github.com/maria-rcks/bsys) - Start Linux services from systemd unit files and collect their logs.
@@ -1633,6 +1635,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Cartograph](https://github.com/OneNoted/blood-cartograph) - Trade supplies between islands to light three lighthouses before the fog rolls in.
 - [Chimebound](https://github.com/jan-bures/chimebound-blood) - Open one self-contained HTML page to tackle logic puzzles offline.
 - [clockwork](https://github.com/iarmankhan/clockwork) - Fit watch components together and wind the mechanism in a browser.
+- [Coffinated](https://github.com/felipebossolani/coffinated) - Push coffins into their crypts on a limited supply of blood, then compare your run with a solver’s proven minimum.
 - [Corpuscle](https://github.com/DECRUX9812/corpuscle) - Direct platelets through a three-dimensional environment to seal damaged blood vessels.
 - [Crimson (mikketa)](https://github.com/mikketa/Crimson) - Try a work-in-progress client for connecting to Minecraft worlds.
 - [Dead Ink](https://github.com/Coolide/DeadInk) - Protect a printing plaza from zombies and upgrade equipment between encounters.
@@ -1642,6 +1645,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [Dernier Arrêt](https://github.com/nearbycoder/dernier-arret) - Fend off zombies from a deserted Paris subway platform in a web game.
 - [Destroy Your Company Speedrun Simulator](https://github.com/derbaderbin/destroy-your-company-speedrun-simulator) - See how quickly you can bankrupt an imaginary AI startup in a browser.
 - [Driftlight](https://github.com/jackmcpickle/mcpickle-merge) - Combine identical objects on an island and resume from a local browser save.
+- [Dripula](https://github.com/felipebossolani/dripula) - Eat drops to slow your bleeding while ghosts track your scent through a castle maze in the browser.
 - [dropet](https://github.com/raythurman2386/dropet) - Raise a pixel art pet by feeding and playing with a blood drop.
 - [echo-game](https://github.com/arturo-source/echo-game) - Use audio clues to slip through unlit rooms and solve puzzles.
 - [Espectral Client](https://github.com/hensito701/espectral-client) - Choose between standard and modified Minecraft installations in a desktop launcher.
@@ -1663,6 +1667,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [mini-empire](https://github.com/z-korp/mini-empire) - Lead an empire through brief strategy battles against a computer rival.
 - [Mini-games](https://github.com/gothammm/mini-games) - Try Slipstream and Hippo’s Picnic in a pair of Blood arcade demos.
 - [Nardi](https://github.com/amkhoyan/blood) - Challenge a friend or computer to long nardi in a browser or terminal.
+- [Nosferatown](https://github.com/felipebossolani/nosferatown) - Watch a vampire town assemble itself in the browser with Wave Function Collapse, then repaint its tiles.
 - [Offal](https://github.com/Kaloszer/offal) - Select a dungeon adventurer and withstand increasingly crowded battles.
 - [Offscroll](https://github.com/Popoch39/offscroll) - Push rivals beyond the edge of a hand-inked platform arena.
 - [Only Blood](https://github.com/nearbycoder/only-blood) - Climb through the body to stay ahead of rising blood.
@@ -1678,6 +1683,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [sandtype](https://github.com/fedeya/sandtype) - Vary your typing cadence to avoid attracting a keystroke-sensitive worm.
 - [Santa vs Everybody](https://github.com/nathanqueme/santa-vs-everybody) - Play a [3D boxing game](https://santa-vs-everybody.vercel.app/) and see how the code handles character poses, collisions, and camera movement.
 - [Scarab Thief](https://github.com/tylerfloyd/scarab-thief) - Outwit mummies with traps as floors collapse in randomly generated tombs.
+- [Sístole](https://github.com/felipebossolani/sistole) - Steer a nanoship up an artery in a browser game whose current and shots follow a heartbeat.
 - [Sky Relay](https://github.com/nearbycoder/sky-relay) - Jump between platforms to set routes for flying couriers.
 - [Snapshot Safari](https://github.com/jay2jp/blood-safari) - Learn controller aiming and focus by taking wildlife pictures in a simulated safari.
 - [Snow Bail](https://github.com/kapilshastriwork-maker/Skatefall) - Take turns riding a snowy ramp and pelting the rider with snowballs.
