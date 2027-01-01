@@ -392,6 +392,7 @@ These programs come from the official Blood repository. Start with the [examples
 - [leftoff](https://github.com/mryan-3/leftoff) - Survey local repositories for outstanding work in a read-only view.
 - [phig](https://github.com/phall1/phig) - Read commit logs and inspect patches without leaving the command line.
 - [Rete](https://github.com/maxffarrell/rete) - Explore how Git computes identifiers for repository objects.
+- [Vein (Yisusocanto)](https://github.com/Yisusocanto/vein) - Browse branches, syntax diffs, 3-way merges, interactive rebases, and GitHub pull requests in a native GPU Git client.
 - [xatan](https://github.com/fiws/xatan) - Pair each local Git branch with its corresponding Xata database branch.
 
 ## Libraries
