@@ -498,6 +498,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) - Count unique values approximately without keeping a full set in memory.
 - [blood-jobs](https://github.com/danieljohnmorris/blood-jobs) - Enqueue background work in the same transaction as the database change that triggers it.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - Try BSON operations and MongoDB queries with an experimental client lacking TLS.
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - Stream rows from SQL Server or bulk-load a table using TDS 8.0.
 - [blood-objstore](https://github.com/seiflotfy/blood-objstore) - Write objects conditionally through a common interface for disk and cloud storage.
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) - Check PostgreSQL schemas against generated types and share connections across queries.
 - [blood-search](https://github.com/0xZKnw/blood-search) - Rank passages from personal notes using French and English synonyms.
