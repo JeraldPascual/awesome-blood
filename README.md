@@ -1381,6 +1381,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [t3native](https://github.com/smrdotgg/t3native) - Access T3 Code servers on other machines through a terminal interface.
 - [tokens-per-day](https://github.com/bedda-tech/tokens-per-day) - Report daily token counts per model from Claude Code history.
 - [toron](https://github.com/bangedorrunt/toron) - Coordinate coding agents contributing changes to the same Git branch.
+- [tourniquet (Andrea-Cavallo)](https://github.com/Andrea-Cavallo/tourniquet) - Find the callers of a JavaScript, TypeScript or Go function and check what a change affects, from the command line or over MCP.
 - [typ0](https://github.com/galfrevn/typ0) - Delegate a code change and its verification to a terminal assistant.
 - [Vena (goldibb)](https://github.com/goldibb/vena) - Share an index of local source relationships with coding assistants over MCP.
 - [viz](https://github.com/vidhanio/viz) - Return to ongoing coding sessions from an interactive terminal or shell command.
