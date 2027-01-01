@@ -901,6 +901,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [threert](https://github.com/0xHayd3n/threert) - Study how WebAssembly drives simulations behind a 3D interface modeled on Three.js.
 - [Vein (michaelignat)](https://github.com/michaelignat/vein) - Generate procedural game scenes with an engine designed for software agents.
 - [vessel (MarrowMC)](https://github.com/MarrowMC/vessel) - Use Marrow extensions to adjust how Minecraft runs on your system.
+- [Vloodx](https://github.com/EnzoVezzaro/vloodx) - Simulate and edit physical voxel worlds from native apps or local coding agents.
 
 ## Testing and verification
 
